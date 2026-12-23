@@ -22,9 +22,10 @@ ChordOpus is a guitar chord exploration platform.
 │  │  │  ├─ diagram/
 │  │  │  ├─ notation/
 │  │  │  └─ solver/
-│  │  ├─ features/     # auth, chord UI, favorites, user pages
+│  │  ├─ features/     # auth, chord UI, progressions, user settings
 │  │  ├─ domain/       # guitar related types, patterns and geometry
 │  │  ├─ rendering/    # SVG rendering engine
+│  │  ├─ context/      # React contexts (auth, theme, saved chords, etc.)
 │  │  ├─ shared/       # UI components, types, utils
 │  │  └─ pages/
 │  ├─ package.json

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "god2": {
+      "command": "node",
+      "args": [
+        "/home/marc/projects/dev/god2/gadgets/god2-mcp/serveur.mjs"
+      ],
+      "env": {}
+    }
+  }
+}
